@@ -1,0 +1,1 @@
+exec /etc/e-smith/events/actions/squidguard-update-databases 2>&1 > /dev/null

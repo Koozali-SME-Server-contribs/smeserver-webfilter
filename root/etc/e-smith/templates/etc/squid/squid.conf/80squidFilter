@@ -1,0 +1,25 @@
+{
+my $sg = $squidguard{'status'} || 'disabled';
+my $sc = $squidclamav{'status'} || 'disabled';
+my $redir = '';
+
+if ($sc eq 'enabled'){
+    $redir = '/usr/bin/squidclamav';
+}
+elsif ($sg eq 'enabled'){
+    $redir = '/usr/bin/squidGuard';
+}
+
+if ($redir ne ''){
+    $OUT .=<<"EOF";
+redirect_program $redir
+redirect_children 20
+EOF
+}
+else{
+    $OUT .= '# neither squidGuard nor squidclamav is enabled';
+}
+}
+
+acl self src 127.0.0.1
+url_rewrite_access deny self

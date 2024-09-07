@@ -1,0 +1,258 @@
+<lexicon lang="pt-br">
+    <entry>
+        <base>WEB_FILTERING</base>
+        <trans>Filtragem Web</trans>
+    </entry>
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Configuraçã de filtragem Web</trans>
+    </entry>
+    <entry>
+        <base>PAGE_DESCRIPTION</base>
+        <trans>Esta página permite voce bloquear algumas categorias de sites web</trans>
+    </entry>
+    <entry>
+        <base>DISABLED</base>
+        <trans>Desabilitado</trans>
+    </entry>
+    <entry>
+        <base>ENABLED</base>
+        <trans>Habilitado</trans>
+    </entry>
+    <entry>
+        <base>DESC_URL_FILTER_STATUS</base>
+        <trans>Você deseja habilitar a filtragem de URL e bloquear as categorias de web sites selecionadas ?</trans>
+    </entry>
+    <entry>
+        <base>LABEL_URL_FILTER_STATUS</base>
+        <trans>Filtragem de URL</trans>
+    </entry>
+    <entry>
+        <base>DESC_AV_FILTER_STATUS</base>
+        <trans>Você quer habilitar a filtragem com antivirus e bloquear download de arquivos infectados ?</trans>
+    </entry>
+    <entry>
+        <base>LABEL_AV_FILTER_STATUS</base>
+        <trans>Filtragem AV</trans>
+    </entry>
+    <entry>
+        <base>DESC_BLOCKED_CATEGORIES</base>
+        <trans>Você deve marcar as categorias de sites web que deseja bloquear</trans>
+    </entry>
+    <entry>
+        <base>BLOCKED_OR_NOT</base>
+        <trans>Bloqueado ?</trans>
+    </entry>
+    <entry>
+        <base>CATEGORY</base>
+        <trans>Categoria</trans>
+    </entry>
+    <entry>
+        <base>BLOCKED_CATEGORIES</base>
+        <trans>Categorias bloqueadas</trans>
+    </entry>
+    <entry>
+        <base>NOT_A_VALID_IP_LIST</base>
+        <trans>Este campo contem um ou mais entradas inválidas</trans>
+    </entry>
+    <entry>
+        <base>adult</base>
+        <trans>Sites adultos, desde eroticos até pornografia hardcore</trans>
+    </entry>
+    <entry>
+        <base>agressif</base>
+        <trans>racistas, anti-semitas, sites que incitam violencia e ódio</trans>
+    </entry>
+    <entry>
+        <base>arjel</base>
+        <trans>Site online de apostas certificados pela ARJEL</trans>
+    </entry>
+    <entry>
+        <base>astrology</base>
+        <trans>Sites relacionadoas a astrologia</trans>
+    </entry>
+    <entry>
+        <base>audio-video</base>
+        <trans>Sites de Audio and video</trans>
+    </entry>
+    <entry>
+        <base>bank</base>
+        <trans>Sites de bancos online</trans>
+    </entry>
+    <entry>
+        <base>blog</base>
+        <trans>Sites que hospedam Blogs</trans>
+    </entry>
+    <entry>
+        <base>celebrity</base>
+        <trans>Sites com notícias de Celebridades</trans>
+    </entry>
+    <entry>
+        <base>chat</base>
+        <trans>Sites de bate papo online</trans>
+    </entry>
+    <entry>
+        <base>child</base>
+        <trans>Sites aprovados para crianças</trans>
+    </entry>
+    <entry>
+        <base>cleaning</base>
+        <trans>Sites para limpar e atualizar computadores</trans>
+    </entry>
+    <entry>
+        <base>cooking</base>
+        <trans>Sites sobre Cozinha</trans>
+    </entry>
+    <entry>
+        <base>dangerous_material</base>
+        <trans>Sites descrevendo como criar materias perigosos (explosivos, veneno, etc.)</trans>
+    </entry>
+    <entry>
+        <base>dating</base>
+        <trans>Sites de encontros</trans>
+    </entry>
+    <entry>
+        <base>drogue</base>
+        <trans>Sites relacionados a drogas</trans>
+    </entry>
+    <entry>
+        <base>filehosting</base>
+        <trans>Sites de hospedagem de arquivos video, imagens, áudio)</trans>
+    </entry>
+    <entry>
+        <base>financial</base>
+        <trans>Sites Financeiros</trans>
+    </entry>
+    <entry>
+        <base>forums</base>
+        <trans>Foruns de discussão</trans>
+    </entry>
+    <entry>
+        <base>gambling</base>
+        <trans>Site de jogos online, cassinos, etc.</trans>
+    </entry>
+    <entry>
+        <base>games</base>
+        <trans>Jogos online games ou distribuição de jogos</trans>
+    </entry>
+    <entry>
+        <base>hacking</base>
+        <trans>Sites de Hacking e ataques a computadores</trans>
+    </entry>
+    <entry>
+        <base>jobsearch</base>
+        <trans>Sites de procura de emprego</trans>
+    </entry>
+    <entry>
+        <base>liste_bu</base>
+        <trans>educational websites for "univ-tlse1.fr"</trans>
+    </entry>
+    <entry>
+        <base>malware</base>
+        <trans>Sites que injetam malware</trans>
+    </entry>
+    <entry>
+        <base>manga</base>
+        <trans>Sites de conteúdo relacionado a Manga e gibis</trans>
+    </entry>
+    <entry>
+        <base>marketingware</base>
+        <trans>Sites de Marketing muito especiais</trans>
+    </entry>
+    <entry>
+        <base>mobile-phone</base>
+        <trans>Sites relacionados a telefone (toques, etc.)</trans>
+    </entry>
+    <entry>
+        <base>phishing</base>
+        <trans>Sites de Phishing, falsos bancos e correlatos</trans>
+    </entry>
+    <entry>
+        <base>press</base>
+        <trans>Sites de Notícias</trans>
+    </entry>
+    <entry>
+        <base>publicite</base>
+        <trans>Publicidade</trans>
+    </entry>
+    <entry>
+        <base>radio</base>
+        <trans>Radios via Internet</trans>
+    </entry>
+    <entry>
+        <base>reaffected</base>
+        <trans>Sites que mudaram de proprietário e por isso de conteúdo</trans>
+    </entry>
+    <entry>
+        <base>redirector</base>
+        <trans>Sites ensinando a contornar filtragem web</trans>
+    </entry>
+    <entry>
+        <base>remote-control</base>
+        <trans>Sites de Controle Remoto</trans>
+    </entry>
+    <entry>
+        <base>sect</base>
+        <trans>Sects</trans>
+    </entry>
+    <entry>
+        <base>sexual_education</base>
+        <trans>Sites que falam sobre educação sexual e podem ser detectados como pornografia</trans>
+    </entry>
+    <entry>
+        <base>shopping</base>
+        <trans>Sites de Compras</trans>
+    </entry>
+    <entry>
+        <base>social_networks</base>
+        <trans>Redes Sociais</trans>
+    </entry>
+    <entry>
+        <base>sports</base>
+        <trans>Esportes</trans>
+    </entry>
+    <entry>
+        <base>strict_redirector</base>
+        <trans>Sites que ensinam contornar filtragem e incluindo os mecanismos de busca clássicos</trans>
+    </entry>
+    <entry>
+        <base>strong_redirector</base>
+        <trans>Sites que ensinam contornar filtragem, mas para os mecanismos de busca clássicos, somente algumas palavras chave são bloqueadas</trans>
+    </entry>
+    <entry>
+        <base>tricheur</base>
+        <trans>Sites que explicam como trapacear em exames</trans>
+    </entry>
+    <entry>
+        <base>warez</base>
+        <trans>Sites de pirataria de software - warez</trans>
+    </entry>
+    <entry>
+        <base>webmail</base>
+        <trans>Webmails (HotMail, Gmail etc.)</trans>
+    </entry>
+    <entry>
+        <base>DESC_UNRESTRICTED</base>
+        <trans><![CDATA[VocÊ pode digitar aqui uma lista de endereços IP(ou range de IP) para as quais a filtragem de URL será desabilitada (mas ainda terá filtragem de virus se estiver habilitada). Por exemplo:<br><br>192.168.1.20<br>192.168.2.0/24<br>192.168.3.0/255.255.255.0<br>192.168.4.5-192.168.4.10<br>]]></trans>
+    </entry>
+    <entry>
+        <base>LABEL_UNRESTRICTED</base>
+        <trans>Endereços IP sem filtragem</trans>
+    </entry>
+    <entry>
+        <base>DESC_BLACK</base>
+        <trans><![CDATA[Os seguintes campos permitem que você crie suas próprias listas de sites bloqueados (blacklist) ou liberados (whitelist). A whitelist sempre tem precedencia sobre a blacklist.<br><br>Você pode digitar aqui uma lista de URLs ou nomes de domínio.]]></trans>
+    </entry>
+    <entry>
+        <base>LABEL_BLACK</base>
+        <trans>Blacklist</trans>
+    </entry>
+    <entry>
+        <base>DESC_WHITE</base>
+        <trans>Digite aqui uma lista de nomes de domínio ou URL que serão liberados</trans>
+    </entry>
+    <entry>
+        <base>LABEL_WHITE</base>
+        <trans>Lista Branca</trans>
+    </entry>
+</lexicon>

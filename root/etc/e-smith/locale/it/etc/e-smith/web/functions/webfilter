@@ -1,0 +1,258 @@
+<lexicon lang="it">
+    <entry>
+        <base>WEB_FILTERING</base>
+        <trans>Filtro Web</trans>
+    </entry>
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Configurazione filtro Web</trans>
+    </entry>
+    <entry>
+        <base>PAGE_DESCRIPTION</base>
+        <trans>Questa pagina consente di bloccare alcune categorie di siti Web</trans>
+    </entry>
+    <entry>
+        <base>DISABLED</base>
+        <trans>Disabilitato</trans>
+    </entry>
+    <entry>
+        <base>ENABLED</base>
+        <trans>Abilitato</trans>
+    </entry>
+    <entry>
+        <base>DESC_URL_FILTER_STATUS</base>
+        <trans>Si vuole abilitare il filtro URL e bloccare categorie selezionate di Siti Web?</trans>
+    </entry>
+    <entry>
+        <base>LABEL_URL_FILTER_STATUS</base>
+        <trans>Filtro URL</trans>
+    </entry>
+    <entry>
+        <base>DESC_AV_FILTER_STATUS</base>
+        <trans>Si vuole attivare il filtro antivirus e bloccare il download di file infetti ?</trans>
+    </entry>
+    <entry>
+        <base>LABEL_AV_FILTER_STATUS</base>
+        <trans>Filtro AV</trans>
+    </entry>
+    <entry>
+        <base>DESC_BLOCKED_CATEGORIES</base>
+        <trans>Si possono controllare le categorie di Siti Web che si vogliono bloccare</trans>
+    </entry>
+    <entry>
+        <base>BLOCKED_OR_NOT</base>
+        <trans>Bloccato?</trans>
+    </entry>
+    <entry>
+        <base>CATEGORY</base>
+        <trans>Categoria</trans>
+    </entry>
+    <entry>
+        <base>BLOCKED_CATEGORIES</base>
+        <trans>Categorie bloccate</trans>
+    </entry>
+    <entry>
+        <base>NOT_A_VALID_IP_LIST</base>
+        <trans>Il campo contiene una o più righe scorrette</trans>
+    </entry>
+    <entry>
+        <base>adult</base>
+        <trans>Siti per adulti spazianti dall'erotismo alla pornografia hardcore</trans>
+    </entry>
+    <entry>
+        <base>agressif</base>
+        <trans>siti razzisti, antisemiti, incitanti all'odio</trans>
+    </entry>
+    <entry>
+        <base>arjel</base>
+        <trans>Siti di scommesse online certificati da ARJEL</trans>
+    </entry>
+    <entry>
+        <base>astrology</base>
+        <trans>Siti astrologici</trans>
+    </entry>
+    <entry>
+        <base>audio-video</base>
+        <trans>Siti contenenti file audio e video</trans>
+    </entry>
+    <entry>
+        <base>bank</base>
+        <trans>Siti di banking online</trans>
+    </entry>
+    <entry>
+        <base>blog</base>
+        <trans>Siti di blogging</trans>
+    </entry>
+    <entry>
+        <base>celebrity</base>
+        <trans>Siti di notizie mondane</trans>
+    </entry>
+    <entry>
+        <base>chat</base>
+        <trans>Chat online</trans>
+    </entry>
+    <entry>
+        <base>child</base>
+        <trans>Siti approvati per bambini</trans>
+    </entry>
+    <entry>
+        <base>cleaning</base>
+        <trans>Siti Web per ripulire ed aggiornare computer</trans>
+    </entry>
+    <entry>
+        <base>cooking</base>
+        <trans>Siti di cucina</trans>
+    </entry>
+    <entry>
+        <base>dangerous_material</base>
+        <trans>Siti Web che descrivono la creazione di sostanze pericolose (esplosivi, veleni, etc.)</trans>
+    </entry>
+    <entry>
+        <base>dating</base>
+        <trans>Siti per incontri on-line (Dating)</trans>
+    </entry>
+    <entry>
+        <base>drogue</base>
+        <trans>Siti che pubblcizzano o commercializzano droghe</trans>
+    </entry>
+    <entry>
+        <base>filehosting</base>
+        <trans>Siti per deposito di file (video, immagini, audio)</trans>
+    </entry>
+    <entry>
+        <base>financial</base>
+        <trans>Siti Web di finanza</trans>
+    </entry>
+    <entry>
+        <base>forums</base>
+        <trans>Forums</trans>
+    </entry>
+    <entry>
+        <base>gambling</base>
+        <trans>Siti per giochi online, casino, etc.</trans>
+    </entry>
+    <entry>
+        <base>games</base>
+        <trans>Siti per giochi online o per distribuzione di giochi</trans>
+    </entry>
+    <entry>
+        <base>hacking</base>
+        <trans>Siti di hacking e attacco ai PC</trans>
+    </entry>
+    <entry>
+        <base>jobsearch</base>
+        <trans>Siti Web di ricerca di lavoro</trans>
+    </entry>
+    <entry>
+        <base>liste_bu</base>
+        <trans>Siti Web di istruzione per "univ-tlse1.fr"</trans>
+    </entry>
+    <entry>
+        <base>malware</base>
+        <trans>Siti Web che infettano con badware</trans>
+    </entry>
+    <entry>
+        <base>manga</base>
+        <trans>Siti Web su manga e fumetti in generale</trans>
+    </entry>
+    <entry>
+        <base>marketingware</base>
+        <trans>Siti Web di commercio molto speciali</trans>
+    </entry>
+    <entry>
+        <base>mobile-phone</base>
+        <trans>Siti Web di telefonia (suoneria ecc.)</trans>
+    </entry>
+    <entry>
+        <base>phishing</base>
+        <trans>Siti Web di phishing, finte banche ed altro</trans>
+    </entry>
+    <entry>
+        <base>press</base>
+        <trans>Siti Web di informazione</trans>
+    </entry>
+    <entry>
+        <base>publicite</base>
+        <trans>Siti Web di pubblicità</trans>
+    </entry>
+    <entry>
+        <base>radio</base>
+        <trans>Radio Internet</trans>
+    </entry>
+    <entry>
+        <base>reaffected</base>
+        <trans>Siti Web che hanno cambiato proprietario e quindi contenuti</trans>
+    </entry>
+    <entry>
+        <base>redirector</base>
+        <trans>Siti Web per evitare il filtro contenuti</trans>
+    </entry>
+    <entry>
+        <base>remote-control</base>
+        <trans>Siti Web per il controllo remoto</trans>
+    </entry>
+    <entry>
+        <base>sect</base>
+        <trans>Sette</trans>
+    </entry>
+    <entry>
+        <base>sexual_education</base>
+        <trans>Siti Web che trattano di educazione sessuale e sono rilevati come pornografici</trans>
+    </entry>
+    <entry>
+        <base>shopping</base>
+        <trans>Siti Web di acquisto on-line</trans>
+    </entry>
+    <entry>
+        <base>social_networks</base>
+        <trans>Social network</trans>
+    </entry>
+    <entry>
+        <base>sports</base>
+        <trans>Siti Web di sport</trans>
+    </entry>
+    <entry>
+        <base>strict_redirector</base>
+        <trans>Come redirector, ma include i motori di ricerca classici</trans>
+    </entry>
+    <entry>
+        <base>strong_redirector</base>
+        <trans>Come strict_redirector, ma per google ed altri blocca solo alcune parole chiave</trans>
+    </entry>
+    <entry>
+        <base>tricheur</base>
+        <trans>Siti Web che spiegano come imbrogliare agli esami</trans>
+    </entry>
+    <entry>
+        <base>warez</base>
+        <trans>Siti Web di software contraffatto</trans>
+    </entry>
+    <entry>
+        <base>webmail</base>
+        <trans>Webmail (hotmail, gmail etc.)</trans>
+    </entry>
+    <entry>
+        <base>DESC_UNRESTRICTED</base>
+        <trans><![CDATA[Qui si può inserire una lista di indirizzi IP (o intervalli di IP) per i quali il filtro URL sarà disabilitato (ma il filtro AV sarà ancora applicato). Per esempio:<br><br>192.168.1.20<br>192.168.2.0/24<br>192.168.3.0/255.255.255.0<br>192.168.4.5-192.168.4.10<br>]]></trans>
+    </entry>
+    <entry>
+        <base>LABEL_UNRESTRICTED</base>
+        <trans>Indirizzi IP non filtrati</trans>
+    </entry>
+    <entry>
+        <base>DESC_BLACK</base>
+        <trans><![CDATA[I campi seguenti permettono di gestire la propria lista di Siti Web bloccati (blacklist) o consentiti (whitelist). La whitelist ha sempre la precedenza .<br><br>Qui si può inserire la lista di domini o URL bloccat.]]></trans>
+    </entry>
+    <entry>
+        <base>LABEL_BLACK</base>
+        <trans>Blacklist</trans>
+    </entry>
+    <entry>
+        <base>DESC_WHITE</base>
+        <trans>Inserire qui la lista di nomi di dominio o URL che saranno consentiti</trans>
+    </entry>
+    <entry>
+        <base>LABEL_WHITE</base>
+        <trans>White List</trans>
+    </entry>
+</lexicon>

@@ -1,0 +1,2 @@
+clamd_local /var/clamav/clamd.socket
+maxsize {$squidclamav{'MaxScanSize'} || '5000000';}

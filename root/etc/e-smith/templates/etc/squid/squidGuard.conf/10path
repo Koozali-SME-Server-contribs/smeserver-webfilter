@@ -1,0 +1,2 @@
+dbhome /var/squidGuard
+logdir /var/log/squidGuard

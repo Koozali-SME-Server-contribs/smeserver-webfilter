@@ -1,0 +1,9 @@
+image = /usr/share/squidGuard/images/blocked.gif
+redirect = http://{$SystemName.'.'.$DomainName}/images/blocked.gif
+proxy = {$SystemName.'.'.$DomainName}
+proxymaster = admin@{$DomainName}
+autoinaddr = 2
+company = {$squidGuard{'CompanyName'} || $ldap{'defaultCompany'}}
+companylogo = {$squidGuard{'CompanyLogo'} || ''}
+squidguard = http://www.squidguard.org
+squidguardlogo = http://www.squidguard.org/Logos/squidGuard.gif

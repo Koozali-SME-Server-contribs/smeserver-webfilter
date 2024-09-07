@@ -1,0 +1,11 @@
+# Do not scan images
+abort ^.*\.(ico|gif|png|jpg)$
+abortcontent ^image\/.*$
+
+# Do not scan streamed videos
+abortcontent ^video\/x-flv$
+abortcontent ^video\/mp4$
+
+# Do not scan sequence of framed Microsoft Media Server (MMS) data packets
+abortcontent ^.*application\/x-mms-framed.*$
+

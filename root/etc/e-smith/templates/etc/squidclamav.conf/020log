@@ -1,0 +1,16 @@
+logfile /var/log/squid/squidclamav.log
+{
+my $debug = $squidclamav{'Debug'} || 'no';
+if ($debug =~ m/^yes|enabled|on|1$/i){
+    $OUT .=<<"EOF";
+
+debug 1
+stat 1
+logredir 1
+
+EOF
+}
+else{
+    $OUT .= "# Debuging is disabled\n";
+}
+}

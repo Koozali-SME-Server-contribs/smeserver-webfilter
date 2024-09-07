@@ -1,0 +1,10 @@
+{
+
+if ( -e "/etc/squid/clamav_whitelist" ){
+    Text::Template::_load_text("/etc/squid/clamav_whitelist");
+}
+else{
+    $OUT .= "";
+}
+
+}

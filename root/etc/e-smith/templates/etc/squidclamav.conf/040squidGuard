@@ -1,0 +1,9 @@
+{
+my $sg = $squidguard{'status'} || 'disabled';
+if ($sg eq 'enabled'){
+    $OUT .= "squidguard /usr/bin/squidGuard\n";
+}
+else{
+    $OUT .= "# squidGuard is disabled\n";
+}
+}

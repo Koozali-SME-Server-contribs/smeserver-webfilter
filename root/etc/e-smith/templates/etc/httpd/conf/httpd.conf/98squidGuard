@@ -1,0 +1,13 @@
+ScriptAlias /squidGuard/cgi-bin/ /usr/share/squidGuard/cgi-bin/
+Alias /squidGuard /usr/share/squidGuard
+
+<Directory /usr/share/squidGuard/cgi-bin>
+    AllowOverride None
+    Options +ExecCGI
+    Require all granted
+</Directory>
+<Directory /usr/share/squidGuard/images>
+    AllowOverride None
+    Options None
+    Require all granted
+</Directory>

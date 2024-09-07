@@ -1,0 +1,258 @@
+<lexicon lang="da">
+    <entry>
+        <base>WEB_FILTERING</base>
+        <trans>Web filter</trans>
+    </entry>
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Web filtrering konfiguration</trans>
+    </entry>
+    <entry>
+        <base>PAGE_DESCRIPTION</base>
+        <trans>Denne side lader dig blokere nogle hjemmeside kategorier</trans>
+    </entry>
+    <entry>
+        <base>DISABLED</base>
+        <trans>Deaktiveret</trans>
+    </entry>
+    <entry>
+        <base>ENABLED</base>
+        <trans>Aktiveret</trans>
+    </entry>
+    <entry>
+        <base>DESC_URL_FILTER_STATUS</base>
+        <trans>Vil du aktivere URL filtrering og blokere valgte hjemmeside kategorier ?</trans>
+    </entry>
+    <entry>
+        <base>LABEL_URL_FILTER_STATUS</base>
+        <trans>URL filter</trans>
+    </entry>
+    <entry>
+        <base>DESC_AV_FILTER_STATUS</base>
+        <trans>du at aktivere antivirus filtrering og blokere download af  inficerede filer ?</trans>
+    </entry>
+    <entry>
+        <base>LABEL_AV_FILTER_STATUS</base>
+        <trans>AV filter</trans>
+    </entry>
+    <entry>
+        <base>DESC_BLOCKED_CATEGORIES</base>
+        <trans>Du kan kontrollere hjemmeside kategorier, du vil blokere</trans>
+    </entry>
+    <entry>
+        <base>BLOCKED_OR_NOT</base>
+        <trans>Blokeret ?</trans>
+    </entry>
+    <entry>
+        <base>CATEGORY</base>
+        <trans>Kategori</trans>
+    </entry>
+    <entry>
+        <base>BLOCKED_CATEGORIES</base>
+        <trans>Blokerede kategorier</trans>
+    </entry>
+    <entry>
+        <base>NOT_A_VALID_IP_LIST</base>
+        <trans>Dette felt indeholder et eller flere poster</trans>
+    </entry>
+    <entry>
+        <base>adult</base>
+        <trans>Voksen websteder lige fra erotisk til hardcore pornografi</trans>
+    </entry>
+    <entry>
+        <base>agressif</base>
+        <trans>racistisk, antisemitisk, tilskyndelse til had websteder</trans>
+    </entry>
+    <entry>
+        <base>arjel</base>
+        <trans>Online betting websteder certificeret af ARJEL</trans>
+    </entry>
+    <entry>
+        <base>astrology</base>
+        <trans>Astrologi relaterede websteder</trans>
+    </entry>
+    <entry>
+        <base>audio-video</base>
+        <trans>Audio og video websteder</trans>
+    </entry>
+    <entry>
+        <base>bank</base>
+        <trans>Online netbanker</trans>
+    </entry>
+    <entry>
+        <base>blog</base>
+        <trans>Blog hosting websteder</trans>
+    </entry>
+    <entry>
+        <base>celebrity</base>
+        <trans>"People" nyheds websteder</trans>
+    </entry>
+    <entry>
+        <base>chat</base>
+        <trans>Online chating websteder</trans>
+    </entry>
+    <entry>
+        <base>child</base>
+        <trans>Websteder godkendt for</trans>
+    </entry>
+    <entry>
+        <base>cleaning</base>
+        <trans>Websteder for at rense og opdatere computere</trans>
+    </entry>
+    <entry>
+        <base>cooking</base>
+        <trans>Websteder for madlavning</trans>
+    </entry>
+    <entry>
+        <base>dangerous_material</base>
+        <trans>Websteder, der beskriver, hvordan man skaber farlige materialer (eksplosive, gift osv.)</trans>
+    </entry>
+    <entry>
+        <base>dating</base>
+        <trans>Dating hjemmesider</trans>
+    </entry>
+    <entry>
+        <base>drogue</base>
+        <trans>Narkotika relaterede hjemmesider</trans>
+    </entry>
+    <entry>
+        <base>filehosting</base>
+        <trans>Fil hosting hjemmesider (video, billeder, lyd)</trans>
+    </entry>
+    <entry>
+        <base>financial</base>
+        <trans>Finansielle websteder</trans>
+    </entry>
+    <entry>
+        <base>forums</base>
+        <trans>Fora</trans>
+    </entry>
+    <entry>
+        <base>gambling</base>
+        <trans>Online spille websteder, kasinoer, etc.</trans>
+    </entry>
+    <entry>
+        <base>games</base>
+        <trans>Online spil eller spil distribution</trans>
+    </entry>
+    <entry>
+        <base>hacking</base>
+        <trans>Hacking og computer angreb websteder</trans>
+    </entry>
+    <entry>
+        <base>jobsearch</base>
+        <trans>Jobs gning</trans>
+    </entry>
+    <entry>
+        <base>liste_bu</base>
+        <trans>uddannelsesm ssige websteder for "univ-tlse1.fr"</trans>
+    </entry>
+    <entry>
+        <base>malware</base>
+        <trans>Websteder der installerer malware</trans>
+    </entry>
+    <entry>
+        <base>manga</base>
+        <trans>Manga og tegneserier relaterede hjemmesider</trans>
+    </entry>
+    <entry>
+        <base>marketingware</base>
+        <trans>Meget specielle marketing websteder</trans>
+    </entry>
+    <entry>
+        <base>mobile-phone</base>
+        <trans>Telefon relaterede websteder (ring, etc.)</trans>
+    </entry>
+    <entry>
+        <base>phishing</base>
+        <trans>Phishing, bank og lignende websteder</trans>
+    </entry>
+    <entry>
+        <base>press</base>
+        <trans>Nyheds websteder</trans>
+    </entry>
+    <entry>
+        <base>publicite</base>
+        <trans>Annonce</trans>
+    </entry>
+    <entry>
+        <base>radio</base>
+        <trans>Internet radiostationer</trans>
+    </entry>
+    <entry>
+        <base>reaffected</base>
+        <trans>Websteder, der har \'e6ndret ejerskab og dermed indhold</trans>
+    </entry>
+    <entry>
+        <base>redirector</base>
+        <trans>Filtrerende omdirigerings websteder</trans>
+    </entry>
+    <entry>
+        <base>remote-control</base>
+        <trans>Fjernbetjening websteder</trans>
+    </entry>
+    <entry>
+        <base>sect</base>
+        <trans>Sekter</trans>
+    </entry>
+    <entry>
+        <base>sexual_education</base>
+        <trans>websteder der taler om seksualundervisning og kan vises som pornografisk</trans>
+    </entry>
+    <entry>
+        <base>shopping</base>
+        <trans>Shopping websteder</trans>
+    </entry>
+    <entry>
+        <base>social_networks</base>
+        <trans>Sociale netverk</trans>
+    </entry>
+    <entry>
+        <base>sports</base>
+        <trans>Sport</trans>
+    </entry>
+    <entry>
+        <base>strict_redirector</base>
+        <trans>Ligesom omdirigering, men omfatter klassiske gemaskiner</trans>
+    </entry>
+    <entry>
+        <base>strong_redirector</base>
+        <trans>Ligesom streng omdirigering, men for Google og andre, kun blokere nogle geord</trans>
+    </entry>
+    <entry>
+        <base>tricheur</base>
+        <trans>Websteder, der forklarer, hvordan du snyde eksamen</trans>
+    </entry>
+    <entry>
+        <base>warez</base>
+        <trans>Websteder for forfalskede programmer</trans>
+    </entry>
+    <entry>
+        <base>webmail</base>
+        <trans>Webmails (hotmail, gmail osv.)</trans>
+    </entry>
+    <entry>
+        <base>DESC_UNRESTRICTED</base>
+        <trans><![CDATA[Du kan indtaste her en IP-adresser listen (eller IP intervaller), for hvilke URL-filtrering vil blive deaktiveret (men AV-filtrering vil stadig blive anvendt). For example:<br><br>192.168.1.20<br>192.168.2.0/24<br>192.168.3.0/255.255.255.0<br>192.168.4.5-192.168.4.10<br>]]></trans>
+    </entry>
+    <entry>
+        <base>LABEL_UNRESTRICTED</base>
+        <trans>Ufiltrerede IP-adresser</trans>
+    </entry>
+    <entry>
+        <base>DESC_BLACK</base>
+        <trans><![CDATA[F\'f8lgende felter lader dig styre din egen liste blokerede websteder (blacklist) eller liste tilladt websteder (whitelist). Den whitelist altid forrang. <br> Du kan indtaste her en liste over blokerede dom\'e6nenavne eller webadresser.]]></trans>
+    </entry>
+    <entry>
+        <base>LABEL_BLACK</base>
+        <trans>Sortlistet</trans>
+    </entry>
+    <entry>
+        <base>DESC_WHITE</base>
+        <trans>Indtast her et dom\'e6nenavne eller webadresse lister, som vil blive tilladt</trans>
+    </entry>
+    <entry>
+        <base>LABEL_WHITE</base>
+        <trans>Hvidlistet</trans>
+    </entry>
+</lexicon>

@@ -1,0 +1,2 @@
+squid_ip 127.0.0.1
+squid_port {$squid{'TCPPort'} || '3128';}
